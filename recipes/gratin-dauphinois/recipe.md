@@ -1,6 +1,6 @@
 # Gratin dauphinois
 
-Pommes de terre au lait, à la crème et au thym.
+Pommes de terre au lait, crème et thym.
 
 *plat, végétarien*
 
