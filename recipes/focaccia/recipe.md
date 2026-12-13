@@ -4,7 +4,7 @@
 
 *boulangerie, vegan*
 
-**2 focaccias**
+**1 focaccia**
 
 ---
 
