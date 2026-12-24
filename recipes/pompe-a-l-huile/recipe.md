@@ -42,6 +42,5 @@ Brioche provençale à l'huile d'olive et à la fleur d'oranger.
 8. Cuire 10 à 15 min à 150 °C avec un bol d'eau dans le four.
 9. Laisser refroidir sur une grille.
 
----
-
+Source:
 - [Pompe à l'huile, Quatre saisons au jardin](https://www.quatresaisonsaujardin.com/recette-de-la-pompe-a-lhuile/)
